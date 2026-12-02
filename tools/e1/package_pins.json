@@ -1,0 +1,399 @@
+{
+ "torch": {
+  "version": "2.15.0+cpu",
+  "filename": "torch-2.15.0+cpu-cp313-cp313-manylinux_2_28_x86_64.whl",
+  "url": "https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl",
+  "size": 209528982,
+  "sha256": "0f6f69701b2d38ddc412364dfb92e2e13e74960d33fa3573b4930ced626e81c7",
+  "upload": "2026-10-28",
+  "license": "BSD-3-Clause (torch) + bundled third-party",
+  "requires": [
+   "filelock",
+   "typing-extensions>=4.13.0",
+   "setuptools>=77.0.3",
+   "sympy>=1.13.3",
+   "networkx>=2.5.1",
+   "jinja2",
+   "fsspec>=0.8.5"
+  ],
+  "required_by": "top"
+ },
+ "transformers": {
+  "version": "5.23.0",
+  "filename": "transformers-5.23.0-py3-none-any.whl",
+  "size": 13336114,
+  "sha256": "018e82fd07490ad5bb58414f65e31576033dc7f36bed10c574843f69b90991bf",
+  "upload": "2026-11-13T14:10:36",
+  "license": "Apache-2.0",
+  "required_by": "top"
+ },
+ "onnxruntime": {
+  "version": "1.32.0",
+  "filename": "onnxruntime-1.32.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+  "size": 27780404,
+  "sha256": "02ea12a28c069ea8510093d95a7f6ff8126bfd9fc5c0d3381c03b80fb2b424ba",
+  "upload": "2026-11-13T11:06:36",
+  "license": "MIT",
+  "required_by": "top"
+ },
+ "onnx": {
+  "version": "1.23.2",
+  "filename": "onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 8881633,
+  "sha256": "7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b",
+  "upload": "2026-10-06T04:25:38",
+  "license": "Apache-2.0",
+  "required_by": "top"
+ },
+ "huggingface-hub": {
+  "version": "2.4.0",
+  "filename": "huggingface_hub-2.4.0-py3-none-any.whl",
+  "size": 857021,
+  "sha256": "42ecfd93ede47bdd333daebbf66a32d7bfe2e18752754fe4d2d4f98a0179d801",
+  "upload": "2026-10-29T15:30:10",
+  "license": "Apache-2.0",
+  "required_by": "top"
+ },
+ "tokenizers": {
+  "version": "0.23.3",
+  "filename": "tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+  "size": 3396193,
+  "sha256": "376851d22bcf9d650a5c3090bb83e6cf9e895fbf0595369fa4cd43c1f69b5f87",
+  "upload": "2026-10-09T10:01:05",
+  "license": "Apache-2.0",
+  "required_by": "top"
+ },
+ "numpy": {
+  "version": "2.5.4",
+  "filename": "numpy-2.5.4-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 16718044,
+  "sha256": "6ffa07666f8da0eef81d149934a626d0d95fbd6838432a33e66245423a9062c0",
+  "upload": "2026-10-10T20:03:21",
+  "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+  "required_by": "top"
+ },
+ "safetensors": {
+  "version": "0.8.0",
+  "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+  "size": 516040,
+  "sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774",
+  "upload": "2026-06-09T07:52:16",
+  "license": "Apache-2.0",
+  "required_by": "top"
+ },
+ "filelock": {
+  "version": "4.2.10",
+  "filename": "filelock-4.2.10-py3-none-any.whl",
+  "size": 218040,
+  "sha256": "9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857",
+  "upload": "2026-11-09T18:57:59",
+  "license": "MIT",
+  "required_by": "torch"
+ },
+ "typing-extensions": {
+  "version": "4.16.0",
+  "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+  "size": 45571,
+  "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+  "upload": "2026-07-02T08:40:04",
+  "license": "PSF-2.0",
+  "required_by": "torch"
+ },
+ "setuptools": {
+  "version": "84.2.1",
+  "filename": "setuptools-84.2.1-py3-none-any.whl",
+  "size": 876263,
+  "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+  "upload": "2026-10-20T19:01:35",
+  "license": "MIT",
+  "required_by": "torch"
+ },
+ "sympy": {
+  "version": "1.14.0",
+  "filename": "sympy-1.14.0-py3-none-any.whl",
+  "size": 6299353,
+  "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+  "upload": "2025-04-27T18:04:59",
+  "license": "BSD-3-Clause",
+  "required_by": "torch"
+ },
+ "networkx": {
+  "version": "3.7",
+  "filename": "networkx-3.7-py3-none-any.whl",
+  "size": 2142205,
+  "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+  "upload": "2026-09-21T16:45:14",
+  "license": "BSD-3-Clause",
+  "required_by": "torch"
+ },
+ "jinja2": {
+  "version": "3.1.6",
+  "filename": "jinja2-3.1.6-py3-none-any.whl",
+  "size": 134899,
+  "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+  "upload": "2025-03-05T20:05:00",
+  "license": "BSD-3-Clause",
+  "required_by": "torch"
+ },
+ "fsspec": {
+  "version": "2026.9.0",
+  "filename": "fsspec-2026.9.0-py3-none-any.whl",
+  "size": 221738,
+  "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+  "upload": "2026-09-18T17:50:41",
+  "license": "BSD-3-Clause",
+  "required_by": "torch"
+ },
+ "packaging": {
+  "version": "26.3",
+  "filename": "packaging-26.3-py3-none-any.whl",
+  "size": 129956,
+  "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+  "upload": "2026-08-04T18:15:27",
+  "license": "Apache-2.0 OR BSD-2-Clause",
+  "required_by": "transformers"
+ },
+ "pyyaml": {
+  "version": "6.0.3",
+  "filename": "pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 801626,
+  "sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+  "upload": "2025-09-25T21:32:28",
+  "license": "MIT",
+  "required_by": "transformers"
+ },
+ "regex": {
+  "version": "2026.11.9",
+  "filename": "regex-2026.11.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 808929,
+  "sha256": "32183c31b090e1ee2bbb60898d236addc0029bf04a6def37175c2bb5419dcfb5",
+  "upload": "2026-11-09T00:40:29",
+  "license": "Apache-2.0 AND CNRI-Python",
+  "required_by": "transformers"
+ },
+ "typer": {
+  "version": "0.29.1",
+  "filename": "typer-0.29.1-py3-none-any.whl",
+  "size": 121064,
+  "sha256": "00dbc549c13428bec1be55fe1f4d0fb8c6637a310e4f178ef14abe9534ee7b58",
+  "upload": "2026-11-11T09:18:38",
+  "license": "MIT",
+  "required_by": "transformers"
+ },
+ "tqdm": {
+  "version": "4.70.1",
+  "filename": "tqdm-4.70.1-py3-none-any.whl",
+  "size": 80199,
+  "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+  "upload": "2026-09-11T07:25:14",
+  "license": "MPL-2.0 AND MIT",
+  "required_by": "transformers"
+ },
+ "flatbuffers": {
+  "version": "25.12.19",
+  "filename": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+  "size": 26661,
+  "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+  "upload": "2025-12-19T23:16:13",
+  "license": "Apache-2.0",
+  "required_by": "onnxruntime"
+ },
+ "protobuf": {
+  "version": "7.36.2",
+  "filename": "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+  "size": 343223,
+  "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+  "upload": "2026-09-17T20:07:54",
+  "license": "BSD-3-Clause",
+  "required_by": "onnxruntime"
+ },
+ "ml-dtypes": {
+  "version": "0.6.0",
+  "filename": "ml_dtypes-0.6.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 410169,
+  "sha256": "26b1f1fa4f0435a2946859823f6e2bf06796f1e9f10f5a05b08a5e3c8f46ff69",
+  "upload": "2026-08-13T14:14:11",
+  "license": "Apache-2.0",
+  "required_by": "onnx"
+ },
+ "click": {
+  "version": "8.5.1",
+  "filename": "click-8.5.1-py3-none-any.whl",
+  "size": 126163,
+  "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+  "upload": "2026-11-06T17:36:59",
+  "license": "BSD-3-Clause",
+  "required_by": "huggingface-hub"
+ },
+ "hf-xet": {
+  "version": "1.8.0",
+  "filename": "hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "size": 4292483,
+  "sha256": "29dab7c904cd1914a0439c6e1306c12c7497c8bd32290fbe563ebf51ca4b6d6d",
+  "upload": "2026-10-30T10:04:22",
+  "license": "Apache-2.0",
+  "required_by": "huggingface-hub"
+ },
+ "httpx2": {
+  "version": "2.16.0",
+  "filename": "httpx2-2.16.0-py3-none-any.whl",
+  "size": 97880,
+  "sha256": "fd2c5d7909e8d86fe92d53020c310ca0e4e431b838c207c5754b9bbf0308d49a",
+  "upload": "2026-10-21T07:09:44",
+  "license": "BSD-3-Clause",
+  "required_by": "huggingface-hub"
+ },
+ "mpmath": {
+  "version": "1.3.0",
+  "filename": "mpmath-1.3.0-py3-none-any.whl",
+  "size": 536198,
+  "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+  "upload": "2023-03-07T16:47:09",
+  "license": "BSD-3-Clause",
+  "required_by": "sympy"
+ },
+ "markupsafe": {
+  "version": "3.0.4",
+  "filename": "markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 23017,
+  "sha256": "434139499bb20b502ed3baa1f169e618f924a97e7a777fea1a49446d80106cf6",
+  "upload": "2026-10-02T23:05:19",
+  "license": "BSD-3-Clause",
+  "required_by": "jinja2"
+ },
+ "pydantic": {
+  "version": "2.14.3",
+  "filename": "pydantic-2.14.3-py3-none-any.whl",
+  "size": 494071,
+  "sha256": "3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8",
+  "upload": "2026-11-05T09:17:02",
+  "license": "MIT",
+  "required_by": "typer"
+ },
+ "shellingham": {
+  "version": "1.5.4",
+  "filename": "shellingham-1.5.4-py2.py3-none-any.whl",
+  "size": 9755,
+  "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+  "upload": "2023-10-24T04:13:38",
+  "license": "ISC",
+  "required_by": "typer"
+ },
+ "rich": {
+  "version": "15.0.0",
+  "filename": "rich-15.0.0-py3-none-any.whl",
+  "size": 310654,
+  "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+  "upload": "2026-04-12T08:24:02",
+  "license": "MIT",
+  "required_by": "typer"
+ },
+ "annotated-doc": {
+  "version": "0.0.6",
+  "filename": "annotated_doc-0.0.6-py3-none-any.whl",
+  "size": 5293,
+  "sha256": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53",
+  "upload": "2026-11-10T18:17:10",
+  "license": "MIT",
+  "required_by": "typer"
+ },
+ "anyio": {
+  "version": "4.16.0",
+  "filename": "anyio-4.16.0-py3-none-any.whl",
+  "size": 134521,
+  "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+  "upload": "2026-11-01T11:20:05",
+  "license": "MIT",
+  "required_by": "httpx2"
+ },
+ "httpcore2": {
+  "version": "2.16.0",
+  "filename": "httpcore2-2.16.0-py3-none-any.whl",
+  "size": 85070,
+  "sha256": "5c4358319f2602d984ad93182c9fee5160f22e9da7babdda870a5e7c4e2dc34f",
+  "upload": "2026-10-21T07:09:42",
+  "license": "BSD-3-Clause",
+  "required_by": "httpx2"
+ },
+ "idna": {
+  "version": "3.20",
+  "filename": "idna-3.20-py3-none-any.whl",
+  "size": 69583,
+  "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+  "upload": "2026-09-17T14:11:03",
+  "license": "BSD-3-Clause",
+  "required_by": "httpx2"
+ },
+ "truststore": {
+  "version": "0.10.5",
+  "filename": "truststore-0.10.5-py3-none-any.whl",
+  "size": 19017,
+  "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+  "upload": "2026-10-12T22:27:30",
+  "license": "MIT",
+  "required_by": "httpx2"
+ },
+ "annotated-types": {
+  "version": "0.8.0",
+  "filename": "annotated_types-0.8.0-py3-none-any.whl",
+  "size": 13427,
+  "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+  "upload": "2026-07-23T20:16:12",
+  "license": "MIT",
+  "required_by": "pydantic"
+ },
+ "pydantic-core": {
+  "version": "2.50.4",
+  "filename": "pydantic_core-2.50.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "size": 2260946,
+  "sha256": "fb2bb5b557080da398b866408117d98fe9731a12334afd0cdff221b458cdc5dc",
+  "upload": "2026-11-05T09:12:44",
+  "license": "MIT",
+  "required_by": "pydantic"
+ },
+ "typing-inspection": {
+  "version": "0.4.5",
+  "filename": "typing_inspection-0.4.5-py3-none-any.whl",
+  "size": 14874,
+  "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+  "upload": "2026-11-04T14:13:22",
+  "license": "MIT",
+  "required_by": "pydantic"
+ },
+ "markdown-it-py": {
+  "version": "4.3.0",
+  "filename": "markdown_it_py-4.3.0-py3-none-any.whl",
+  "size": 96951,
+  "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+  "upload": "2026-11-10T16:18:28",
+  "license": "MIT",
+  "required_by": "rich"
+ },
+ "pygments": {
+  "version": "2.21.0",
+  "filename": "pygments-2.21.0-py3-none-any.whl",
+  "size": 1250147,
+  "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+  "upload": "2026-08-17T08:02:44",
+  "license": "BSD-2-Clause",
+  "required_by": "rich"
+ },
+ "h11": {
+  "version": "0.16.0",
+  "filename": "h11-0.16.0-py3-none-any.whl",
+  "size": 37515,
+  "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+  "upload": "2025-04-24T03:35:24",
+  "license": "MIT",
+  "required_by": "httpcore2"
+ },
+ "mdurl": {
+  "version": "0.1.2",
+  "filename": "mdurl-0.1.2-py3-none-any.whl",
+  "size": 9979,
+  "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+  "upload": "2022-08-14T12:40:09",
+  "license": "MIT",
+  "required_by": "markdown-it-py"
+ }
+}

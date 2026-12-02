@@ -1,0 +1,222 @@
+{
+ "schema": "h4-tokenizer-sources/v1",
+ "checked_at": "2026-11-28",
+ "source": "https://huggingface.co/api/models/<repo>?blobs=true",
+ "models": [
+  {
+   "key": "M1",
+   "repo": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "license": "MIT",
+   "card_max_tokens": 8192,
+   "dim": 1024,
+   "gated": false,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "note": "official usage: no prefix/instruction for queries or passages",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 687,
+     "git_blob_sha1": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 123,
+     "git_blob_sha1": "1fba91c78a6c8e17227058ab6d4d3acb5d8630a9"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 54,
+     "git_blob_sha1": "0140ba1eac83a3c9b857d64baba91969d988624b"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17098108,
+     "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 444,
+     "git_blob_sha1": "dc69ac559dcba2694012009aaa108c614541789a"
+    }
+   ],
+   "total_bytes": 17100380
+  },
+  {
+   "key": "M2",
+   "repo": "nlpai-lab/KURE-v1",
+   "revision": "444abe2a0ef1d6fd226b31de0b94133430b4de8e",
+   "license": "MIT",
+   "card_max_tokens": 8192,
+   "dim": 1024,
+   "gated": false,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "note": "bge-m3 fine-tune; no prefix",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 807,
+     "git_blob_sha1": "e0959c1dcb16662b5de2b8552e5475a1089ef165"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 220,
+     "git_blob_sha1": "9eb0a69d9313e42d4f0f3f860733770978e70229"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 54,
+     "git_blob_sha1": "0140ba1eac83a3c9b857d64baba91969d988624b"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17083053,
+     "sha256": "fb3c3b93c46fd5a8634e262e1b7de7da11a18b527aa2282b312952b692781dfd"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1203,
+     "git_blob_sha1": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+    }
+   ],
+   "total_bytes": 17086301
+  },
+  {
+   "key": "M3",
+   "repo": "intfloat/multilingual-e5-large-instruct",
+   "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+   "license": "MIT",
+   "card_max_tokens": 512,
+   "dim": 1024,
+   "gated": false,
+   "input_format": {
+    "doc": "",
+    "query": "Instruct: {task}\nQuery: "
+   },
+   "note": "passages without prefix; queries with one-line task instruction",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 690,
+     "git_blob_sha1": "f92397ec9462da6e5e34fa22a43cf234093481e8"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 128,
+     "git_blob_sha1": "486b40b74e493da9295e67f851141d361e95b284"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17082756,
+     "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1182,
+     "git_blob_sha1": "bc9cb006ea6982868d4e32f58506b1d17873b21f"
+    }
+   ],
+   "total_bytes": 17085720
+  },
+  {
+   "key": "M4",
+   "repo": "Alibaba-NLP/gte-multilingual-base",
+   "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+   "license": "Apache-2.0",
+   "card_max_tokens": 8192,
+   "dim": 768,
+   "gated": false,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "note": "no prefix; model code is remote code (not used here: tokenizer only)",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 713,
+     "git_blob_sha1": "4f3172fa5985f67081d1d48d38f2ea7708c3ab73"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 55,
+     "git_blob_sha1": "b3030f4edaca7791ed3d3bfd6dd41bb25b54718c"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17082756,
+     "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1149,
+     "git_blob_sha1": "9b34bdaff958c3af7ffd359f71ee05fe7651e3fa"
+    }
+   ],
+   "total_bytes": 17085637
+  },
+  {
+   "key": "M5",
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "license": "Apache-2.0",
+   "card_max_tokens": 32768,
+   "dim": 1024,
+   "gated": false,
+   "input_format": {
+    "doc": "",
+    "query": "Instruct: {task}\nQuery:"
+   },
+   "note": "documents without instruction; queries with instruction; EOS appended by tokenizer post-processor",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 727,
+     "git_blob_sha1": "cef2749ee93607b8f9a58ec72f4f6bfaf874e71d"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 215,
+     "git_blob_sha1": "76aef3ade63553ebb698fe3c2a3264040ed093f8"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 11423705,
+     "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 9706,
+     "git_blob_sha1": "7345216a0785dc7086e8c245b2a9d3896ce2b756"
+    }
+   ],
+   "total_bytes": 11434353
+  }
+ ]
+}

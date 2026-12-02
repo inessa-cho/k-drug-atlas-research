@@ -1,0 +1,60 @@
+{
+ "version": "e3-c1-main-v1",
+ "frozen": "2026-11-30",
+ "approved": "C1 main judging (user approval 2026-11-30)",
+ "primaries": [
+  "argon",
+  "astra"
+ ],
+ "arbiter": "opus",
+ "stage": "main",
+ "stage_cap_usd": 17.0,
+ "global_cap_usd": 34.2,
+ "judges": {
+  "argon": {
+   "model": "google/gemini-4-argon",
+   "canonical": "google/gemini-4-argon-20261013",
+   "provider_slug": "google-vertex",
+   "expected_provider": "Google",
+   "effort": "low",
+   "prompt": "v2",
+   "prompt_sha256": "e3e8b29ca2e0fad12fe49dadcc430e5e6aad3dbcd456fed821e81be296bbe555",
+   "schema_sha256": "fa9d81555003a5a28067136213c1dd867e47516ac2994b7afb10caab4afc4ccd",
+   "max_tokens": 600,
+   "max_tokens_retry": 2000,
+   "reasoning_exclude": true,
+   "batch_completion_window": "24h",
+   "allow_fallbacks": false
+  },
+  "astra": {
+   "model": "openai/gpt-6.2-astra",
+   "canonical": "openai/gpt-6.2-astra-20261117",
+   "provider_slug": "openai",
+   "expected_provider": "OpenAI",
+   "effort": "low",
+   "prompt": "v1",
+   "prompt_sha256": "7f08ea81dd053a8853ee4d16c02de2ef2d89dffebcfe504ebf5af08ff9b4d388",
+   "schema_sha256": "05bc617ed429a29e2f2c5dd96e6f8a22dfa3d0bcaf39b11da23b14c2119f6e85",
+   "max_tokens": 1200,
+   "max_tokens_retry": 2000,
+   "reasoning_exclude": true,
+   "batch_completion_window": "24h",
+   "allow_fallbacks": false
+  },
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "canonical": "anthropic/claude-opus-5.5-20260921",
+   "provider_slug": "anthropic",
+   "expected_provider": "Anthropic",
+   "effort": "low",
+   "prompt": "v1",
+   "prompt_sha256": "7f08ea81dd053a8853ee4d16c02de2ef2d89dffebcfe504ebf5af08ff9b4d388",
+   "schema_sha256": "05bc617ed429a29e2f2c5dd96e6f8a22dfa3d0bcaf39b11da23b14c2119f6e85",
+   "max_tokens": 1200,
+   "max_tokens_retry": 2000,
+   "reasoning_exclude": true,
+   "batch_completion_window": "24h",
+   "allow_fallbacks": false
+  }
+ }
+}

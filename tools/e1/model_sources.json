@@ -1,0 +1,319 @@
+{
+ "schema": "e1-model-sources-v1",
+ "checked_at": "2026-11-28",
+ "source": "https://huggingface.co/api/models/<repo>/tree/<revision>?recursive=true (size, git oid, lfs sha256)",
+ "policy": {
+  "weights_format": "safetensors only (no pickle .bin/.pt)",
+  "trust_remote_code": false,
+  "not_downloaded": [
+   "*.py",
+   "README.md",
+   "images/*",
+   "onnx/*",
+   "pytorch_model.bin",
+   "generation_config.json",
+   "vocab.json",
+   "merges.txt",
+   "sentencepiece.bpe.model"
+  ]
+ },
+ "models": [
+  {
+   "key": "M3",
+   "repo": "intfloat/multilingual-e5-large-instruct",
+   "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+   "license": "MIT",
+   "dim": 1024,
+   "card_max_tokens": 512,
+   "input_format": {
+    "doc": "",
+    "query": "Instruct: {task}\nQuery: "
+   },
+   "pooling": "mean",
+   "normalize": true,
+   "files": [
+    {
+     "file": "config.json",
+     "size": 690,
+     "git_blob_sha1": "f92397ec9462da6e5e34fa22a43cf234093481e8"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 128,
+     "git_blob_sha1": "486b40b74e493da9295e67f851141d361e95b284"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17082756,
+     "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1182,
+     "git_blob_sha1": "bc9cb006ea6982868d4e32f58506b1d17873b21f"
+    },
+    {
+     "file": "modules.json",
+     "size": 349,
+     "git_blob_sha1": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+     "file": "1_Pooling/config.json",
+     "size": 271,
+     "git_blob_sha1": "c5bf064bf9373d01df9cfe9437084f3bd5d33b14"
+    },
+    {
+     "file": "model.safetensors",
+     "size": 1119825680,
+     "sha256": "dd6b6e4f52db0a7aff83a13d10e6c5342ef9f6ab799bad3221f4b35ef390fa85"
+    }
+   ]
+  },
+  {
+   "key": "M4",
+   "repo": "Alibaba-NLP/gte-multilingual-base",
+   "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+   "license": "Apache-2.0",
+   "dim": 768,
+   "card_max_tokens": 8192,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "pooling": "cls",
+   "normalize": true,
+   "files": [
+    {
+     "file": "config.json",
+     "size": 713,
+     "git_blob_sha1": "4f3172fa5985f67081d1d48d38f2ea7708c3ab73"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 55,
+     "git_blob_sha1": "b3030f4edaca7791ed3d3bfd6dd41bb25b54718c"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17082756,
+     "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1149,
+     "git_blob_sha1": "9b34bdaff958c3af7ffd359f71ee05fe7651e3fa"
+    },
+    {
+     "file": "modules.json",
+     "size": 349,
+     "git_blob_sha1": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+     "file": "1_Pooling/config.json",
+     "size": 190,
+     "git_blob_sha1": "da5bfd57e34ca45582e4bdbaa3e6deb9efffa08d"
+    },
+    {
+     "file": "model.safetensors",
+     "size": 610753338,
+     "sha256": "f5a35a10faa54da7717870af1517c9b41e9bd8e3880bc5a8e9363d4c3c63e9b0"
+    }
+   ]
+  },
+  {
+   "key": "M5",
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "license": "Apache-2.0",
+   "dim": 1024,
+   "card_max_tokens": 32768,
+   "input_format": {
+    "doc": "",
+    "query": "Instruct: {task}\nQuery:"
+   },
+   "pooling": "last_token",
+   "normalize": true,
+   "files": [
+    {
+     "file": "config.json",
+     "size": 727,
+     "git_blob_sha1": "cef2749ee93607b8f9a58ec72f4f6bfaf874e71d"
+    },
+    {
+     "file": "config_sentence_transformers.json",
+     "size": 215,
+     "git_blob_sha1": "76aef3ade63553ebb698fe3c2a3264040ed093f8"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 11423705,
+     "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 9706,
+     "git_blob_sha1": "7345216a0785dc7086e8c245b2a9d3896ce2b756"
+    },
+    {
+     "file": "modules.json",
+     "size": 349,
+     "git_blob_sha1": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+     "file": "1_Pooling/config.json",
+     "size": 313,
+     "git_blob_sha1": "b6291baabbc39f9792d6759883a47d7d5bd0fbcf"
+    },
+    {
+     "file": "model.safetensors",
+     "size": 1191586416,
+     "sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd"
+    }
+   ]
+  },
+  {
+   "key": "M1",
+   "repo": "BAAI/bge-m3",
+   "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d",
+   "dim": 1024,
+   "card_max_tokens": 8192,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "pooling": "cls",
+   "normalize": true,
+   "license": "MIT",
+   "weights_source": {
+    "ref": "refs/pr/130",
+    "kind": "HF SFconvertbot safetensors conversion (open, not merged by the maintainers)",
+    "parent_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "diff_vs_parent": "adds model.safetensors only (no other file added, removed or changed; checked 2026-11-29 via the tree API)",
+    "original_weights": {
+     "file": "pytorch_model.bin",
+     "sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+     "last_commit": "29fbe26b (2024-01-28), unchanged since",
+     "not_downloaded": "pickle"
+    },
+    "independent_conversions_same_sha256": [
+     "refs/pr/46 (2024-04-15)",
+     "refs/pr/71 (2024-07-09)",
+     "refs/pr/103 (2025-01-29)",
+     "refs/pr/118 (2025-04-29)",
+     "refs/pr/130 (2025-08-13)"
+    ],
+    "note": "dense vectors only; sparse_linear.pt / colbert_linear.pt and onnx/* not downloaded"
+   },
+   "files": [
+    {
+     "file": "config.json",
+     "size": 687,
+     "git_blob_sha1": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 54,
+     "git_blob_sha1": "0140ba1eac83a3c9b857d64baba91969d988624b"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17098108,
+     "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 444,
+     "git_blob_sha1": "dc69ac559dcba2694012009aaa108c614541789a"
+    },
+    {
+     "file": "modules.json",
+     "size": 349,
+     "git_blob_sha1": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+     "file": "1_Pooling/config.json",
+     "size": 191,
+     "git_blob_sha1": "9bd85925f325e25246d94c4918dc02ab98f2a1b7"
+    },
+    {
+     "file": "model.safetensors",
+     "size": 2271064456,
+     "sha256": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e"
+    }
+   ]
+  },
+  {
+   "key": "M2",
+   "repo": "nlpai-lab/KURE-v1",
+   "revision": "444abe2a0ef1d6fd226b31de0b94133430b4de8e",
+   "dim": 1024,
+   "card_max_tokens": 8192,
+   "input_format": {
+    "doc": "",
+    "query": ""
+   },
+   "pooling": "cls",
+   "normalize": true,
+   "license": "MIT",
+   "base_model": "BAAI/bge-m3 (fine-tune)",
+   "files": [
+    {
+     "file": "config.json",
+     "size": 807,
+     "git_blob_sha1": "e0959c1dcb16662b5de2b8552e5475a1089ef165"
+    },
+    {
+     "file": "sentence_bert_config.json",
+     "size": 54,
+     "git_blob_sha1": "0140ba1eac83a3c9b857d64baba91969d988624b"
+    },
+    {
+     "file": "special_tokens_map.json",
+     "size": 964,
+     "git_blob_sha1": "b1879d702821e753ffe4245048eee415d54a9385"
+    },
+    {
+     "file": "tokenizer.json",
+     "size": 17083053,
+     "sha256": "fb3c3b93c46fd5a8634e262e1b7de7da11a18b527aa2282b312952b692781dfd"
+    },
+    {
+     "file": "tokenizer_config.json",
+     "size": 1203,
+     "git_blob_sha1": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+    },
+    {
+     "file": "modules.json",
+     "size": 349,
+     "git_blob_sha1": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+     "file": "1_Pooling/config.json",
+     "size": 297,
+     "git_blob_sha1": "553a16bda12e2a6d2bb35de78c6ea264b7856e6a"
+    },
+    {
+     "file": "model.safetensors",
+     "size": 2271064456,
+     "sha256": "c18156e80caf8ff45eb84a24a853130c3bca03087ccb41b051f86e7556bae02c"
+    }
+   ]
+  }
+ ],
+ "checked_at_d2": "2026-11-29"
+}

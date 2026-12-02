@@ -1,0 +1,178 @@
+{
+ "schema": "kda-run-registry/v1",
+ "note": "Reviewed role of every rsm run (decision F1, option A, 2026-11-28). Documentation only: rsm and kda are unchanged. 'current' = input for the next stage; 'record' = kept on purpose, not an active job.",
+ "updated": "2026-11-30",
+ "runs": [
+  {
+   "run_id": "k-drug-atlas-20261126-raw-snapshot-01",
+   "state": "OPEN",
+   "role": "record",
+   "status": "incident_record",
+   "note": "2026-11-26 empty-seal incident (21 empty shards, closed without collect). Evidence in docs/data-audit/2026-11-26/incidents/. Not an active job."
+  },
+  {
+   "run_id": "k-drug-atlas-20261126-raw-snapshot-02",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "raw_snapshot",
+   "note": "Raw data (with the alpha supplement forms logical snapshot k-drug-atlas-raw-20261127-v2)."
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-raw-hira-ingr-alpha-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "raw_supplement"
+  },
+  {
+   "run_id": "k-drug-atlas-20261126-reference-hira-atc-01",
+   "state": "COMPLETE",
+   "role": "restricted_reference",
+   "status": "licence_restricted",
+   "note": "HIRA ATC mapping CSV (KOGL type 3: attribution, no modification). Never read by pipelines; path guards in N-2/N-3."
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-p1-failure-evidence-01",
+   "state": "COMPLETE",
+   "role": "record",
+   "status": "failure_evidence",
+   "note": "Events and outputs of the failed P1 attempt -01 (superseded by p1-profile-02)."
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-p1-profile-02",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "profile"
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-n1-normalize-01",
+   "state": "COMPLETE",
+   "role": "record",
+   "status": "superseded_valid",
+   "superseded_by": "k-drug-atlas-20261127-n1-normalize-03",
+   "note": "norm-v1.0. Valid and unchanged; superseded as pipeline input by norm-v1.1."
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-n1-normalize-02",
+   "state": "OPEN",
+   "role": "record",
+   "status": "stopped_not_sealed",
+   "note": "First norm-v1.1 attempt, stopped at verification (C3 count 190 != 246). Nothing sealed; closed without shards. Evidence inside n1-normalize-03 shard-0023 verification/attempt-02-stopped/. Not an active job."
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-n1-normalize-03",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "normalized",
+   "normalizer_version": "norm-v1.1"
+  },
+  {
+   "run_id": "k-drug-atlas-20261127-n2-er-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "entity_tables",
+   "version": "er-v1.0"
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-n3-dur-recall-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "dur_recall_models",
+   "version": "n3-v1.0"
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-n4-kg-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "product_view_and_graph",
+   "version": "n4-v1.0",
+   "profile": "core"
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-n5-chunks-01",
+   "state": "OPEN",
+   "role": "record",
+   "status": "stopped_not_sealed",
+   "note": "n5-v1.0 attempt, stopped at verification (V6: title-only articles/sections not extracted). Nothing sealed; closed without shards. Evidence inside n5-chunks-02 shard-0003 verification/attempt-01-stopped/. Not an active job."
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-n5-chunks-02",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "documents_and_chunks",
+   "version": "n5-v1.1",
+   "chunk_set": "struct-article-v1:8c40818decf3"
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-h4-tokens-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "tokenizer_profile",
+   "version": "h4-v1",
+   "profile": "core"
+  },
+  {
+   "run_id": "k-drug-atlas-20261128-e1-bench-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "embedding_cpu_benchmark",
+   "version": "e1-v1",
+   "note": "E1 small benchmark (M3/M4/M5, Parrot + Marek). 2,000-input sample vectors only; not a corpus embedding. P-M5-ort32 bs-32 OOM-killed, rerun as P-M5-ort32r without bs-32."
+  },
+  {
+   "run_id": "k-drug-atlas-20261129-e2-bench-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "embedding_distributed_benchmark",
+   "version": "e2-v1",
+   "note": "E2 M4 torch FP32 on S10K: A / B2 / B3 / C2 (Ray) / C3 (Ray) + fault tests FB, FC. Benchmark vectors only; not a corpus embedding."
+  },
+  {
+   "run_id": "k-drug-atlas-20261129-e3-data-draft-01",
+   "state": "COMPLETE",
+   "role": "record",
+   "status": "eval_data_draft",
+   "version": "e3-v1",
+   "note": "E3 queries (150 gold drafts awaiting user review + 450 silver), qrels, hard negatives, 10k sub-corpus, dev/test split. Draft: test lock after gold review. Superseded by e3-data-draft-02 (e3-v2); kept as the v1 record."
+  },
+  {
+   "run_id": "k-drug-atlas-20261129-e3-data-draft-02",
+   "state": "COMPLETE",
+   "role": "record",
+   "status": "eval_data_draft",
+   "version": "e3-v2",
+   "note": "E3 v2: dosage-form aware silver wording and grading, more hard negatives, unanswerable scopes (dataset/subcorpus), gold_review_bundle.json for the review UI. Gold not reviewed yet; test lock after review. Kept; e3-v3 (draft-03) builds on it unchanged."
+  },
+  {
+   "run_id": "k-drug-atlas-20261129-e3-data-draft-03",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "eval_data_v0",
+   "version": "e3-v3",
+   "note": "E3 V0: query sets curated/template, tiers S0 (structural) / S1 (LLM-assisted silver, pending) / U; deterministic labels with basis, judge queue 1,655, 100 sentinels incl. keyword traps, pilot plan 400, realism flags, light review bundle. No paid calls."
+  },
+  {
+   "run_id": "k-drug-atlas-20261130-e3-judge-pilot-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "judge_pilot",
+   "version": "e3-judge-v1",
+   "note": "E3 V1 pilot: 400 pairs (100 sentinels + 300 real) x 3 judges (Gemini 4 Argon, Claude Opus 5.5, GPT-6.2 Astra) via OpenRouter Batch, low effort; + smoke 2 and repeat 30. Actual $5.83. Argon fails Q2 (quote 92.0%); main judging not started. Data in shard-0002; empty shard-0001 (sealed by mistake) retired with user approval (rsm 1.0.1 retire-empty)."
+  },
+  {
+   "run_id": "k-drug-atlas-20261130-e3-judge-argon-v2-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "judge_pilot_rejudge",
+   "version": "e3-judge-v1+prompt-v2",
+   "note": "Gemini 4 Argon re-judge with prompt v2 (one contiguous verbatim span per quote, quotes array) on the 400 pilot pairs + 30 fresh check items. Passes Q1-Q6 (quote 99.3%); kappa vs Astra 0.881; actual $0.86. C1 eligible; main judging not approved."
+  },
+  {
+   "run_id": "k-drug-atlas-20261130-e3-judge-main-01",
+   "state": "COMPLETE",
+   "role": "current",
+   "status": "judge_main_c1_draft",
+   "version": "e3-c1-main-v1",
+   "note": "C1 main judging: 1,060 pairs (760 new + 300 pilot reused); Argon v2 + Astra primaries, Opus arbitration (64). S1 1,056 / U 4; kappa 0.914; negative audit 300 (pos_llm_found 24.7%, grade 2 only 1.3%); 595 negatives unaudited. Main cost $6.94, E3 total $13.63. Draft qrels, light review bundle (207 items). NOT frozen."
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# H4 pinned packages (all wheels uploaded before 2026-11-14). Install: pip install --no-deps --require-hashes -r <this file>
+tokenizers==0.23.3 --hash=sha256:376851d22bcf9d650a5c3090bb83e6cf9e895fbf0595369fa4cd43c1f69b5f87
